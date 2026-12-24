@@ -1,0 +1,23 @@
+{
+  "name": "gitaction",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/yousseff-PlayGround/GitAction#readme",
+  "bugs": {
+    "url": "https://github.com/yousseff-PlayGround/GitAction/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yousseff-PlayGround/GitAction.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "src/app.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "jest": "^30.5.2"
+  }
+}
