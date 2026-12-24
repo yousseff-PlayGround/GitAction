@@ -5,6 +5,9 @@ on:
       - "release/**"
     paths:
       - "src/**"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/**"
   pull_request:
     branches:
       - main
@@ -19,6 +22,6 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
-        
+
       - name: Run tests
         run: npm test
